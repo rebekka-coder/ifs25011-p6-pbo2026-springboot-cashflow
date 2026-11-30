@@ -10,10 +10,7 @@ import org.springframework.web.filter.OncePerRequestFilter;
 
 import java.io.IOException;
 
-/**
- * Cache panjang untuk bundel frontend Vaadin ber-hash (/VAADIN/build/**).
- * Header Cache-Control/Expires dari handler lain diabaikan agar tidak menimpa nilai ini.
- */
+/** Cache panjang untuk bundel frontend Vaadin ber-hash (/VAADIN/build/**). */
 @Component
 public class CacheControlFilter extends OncePerRequestFilter {
 

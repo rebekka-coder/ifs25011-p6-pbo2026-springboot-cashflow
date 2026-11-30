@@ -2,9 +2,8 @@ package org.delcom.ifs25011p6pbo2026springbootcashflow;
 
 import com.vaadin.flow.component.dependency.StyleSheet;
 import com.vaadin.flow.component.page.AppShellConfigurator;
-import com.vaadin.flow.component.page.AppShellSettings;
 import com.vaadin.flow.component.page.Meta;
-import com.vaadin.flow.server.PWA;
+import com.vaadin.flow.server.AppShellSettings;
 import com.vaadin.flow.theme.lumo.Lumo;
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
@@ -13,7 +12,6 @@ import org.springframework.boot.autoconfigure.SpringBootApplication;
 @StyleSheet(Lumo.STYLESHEET)
 @StyleSheet("styles.css")
 @Meta(name = "description", content = "Cashflow: aplikasi pencatat pemasukan dan pengeluaran dengan bantuan AI.")
-@PWA(name = "Cashflow", shortName = "Cashflow", iconPath = "icons/icon.png")
 public class App implements AppShellConfigurator {
 
     @Override
